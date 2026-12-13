@@ -1,0 +1,26 @@
+.icon-button.spinning svg {
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.status-tag.warning {
+  color: var(--orange);
+  border-color: #58412e;
+  background: #ffbd7709;
+}
+.status-tag.warning i {
+  background: var(--orange);
+  box-shadow: 0 0 7px #ffbd7780;
+}
+.status-tag.critical {
+  color: var(--red);
+  border-color: #573531;
+  background: #ff7f7609;
+}
+.status-tag.critical i {
+  background: var(--red);
+  box-shadow: 0 0 7px #ff7f7680;
+}
